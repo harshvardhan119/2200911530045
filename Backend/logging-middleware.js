@@ -1,14 +1,14 @@
 
 class LoggingMiddleware {
     constructor() {
-        this.accessToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJNYXBDbGFpbXMiOnsiYXVkIjoiaHR0cDovLzIwLjI0NC41Ni4xNDQvZXZhbHVhdGlvbi1zZXJ2aWNlIiwiZW1haWwiOiIyMmNzYWltbDA1OUBqc3NhdGVuLmFjLmluIiwiZXhwIjoxNzU3NDkxMjM5LCJpYXQiOjE3NTc0OTAzMzksImlzcyI6IkFmZm9yZCBNZWRpY2FsIFRlY2hub2xvZ2llcyBQcml2YXRlIExpbWl0ZWQiLCJqdGkiOiJkZWJlYWI1ZC1hMWJiLTRlMzAtYTBlMC00MDdjMzlhOTg5ZjciLCJsb2NhbGUiOiJlbi1JTiIsIm5hbWUiOiJoYXJzaCB2YXJkaGFuIHNpbmdoIiwic3ViIjoiNzQwNzNjNWItN2UzMy00MmYzLWJlODQtNzZlYmQ4MmFiN2U5In0sImVtYWlsIjoiMjJjc2FpbWwwNTlAanNzYXRlbi5hYy5pbiIsIm5hbWUiOiJoYXJzaCB2YXJkaGFuIHNpbmdoIiwicm9sbE5vIjoiMjIwMDkxMTUzMDA0NSIsImFjY2Vzc0NvZGUiOiJOV2t0QnUiLCJjbGllbnRJRCI6Ijc0MDczYzViLTdlMzMtNDJmMy1iZTg0LTc2ZWJkODJhYjdlOSIsImNsaWVudFNlY3JldCI6InhLZ2dOenRlQUdZYWpQQVAifQ.uAZLxEgeGwa0zfDQxGM_Y0AQvcq6jPiU_pHXsGYEH_E";
+        this.accessToken = null;
         this.authConfig = {
-    "email": "22csaiml059@jssaten.ac.in",
-    "name": "harsh vardhan singh",
-    "rollNo": "2200911530045",
-    "accessCode": "NWktBu",
-    "clientID": "74073c5b-7e33-42f3-be84-76ebd82ab7e9",
-    "clientSecret": "xKggNzteAGYajPAP"
+   email: process.env.EMAIL,
+    name: process.env.NAME,
+    rollNo: process.env.ROLL_NO,
+    accessCode: process.env.ACCESS_CODE,
+    clientID: process.env.CLIENT_ID,
+    clientSecret: process.env.CLIENT_SECRET
 };
         this.baseUrl = "http://20.244.56.144/evaluation-service";
        

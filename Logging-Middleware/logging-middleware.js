@@ -3,12 +3,12 @@ class LoggingMiddleware {
     constructor() {
         this.accessToken = null;
         this.authConfig = {
-    "email": "22csaiml059@jssaten.ac.in",
-    "name": "harsh vardhan singh",
-    "rollNo": "2200911530045",
-    "accessCode": "NWktBu",
-    "clientID": "74073c5b-7e33-42f3-be84-76ebd82ab7e9",
-    "clientSecret": "xKggNzteAGYajPAP"
+    email: process.env.EMAIL,
+    name: process.env.NAME,
+    rollNo: process.env.ROLL_NO,
+    accessCode: process.env.ACCESS_CODE,
+    clientID: process.env.CLIENT_ID,
+    clientSecret: process.env.CLIENT_SECRET
 };
         this.baseUrl = "http://20.244.56.144/evaluation-service";
        
